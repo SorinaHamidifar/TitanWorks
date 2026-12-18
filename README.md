@@ -1,5 +1,5 @@
 # ================================
-# Project: IdeaForge — crafting resilient 
+# Project: IdeaForge — crafting resil
 # Description:
 # A workshop of big ideas — crafting resilient software,
 # testing new technologies, and building projects that endure.
